@@ -1,18 +1,16 @@
 {
-  "name": "innercircle",
+  "name": "inner-circle",
   "private": true,
   "sideEffects": false,
   "type": "module",
   "scripts": {
     "dev": "vite dev",
     "build": "vite build",
-    "build:dev": "vite build --mode development",
     "preview": "vite preview",
     "lint": "eslint .",
     "format": "prettier --write .",
-    "cloudflare": "npm run build && wrangler pages deploy dist --project-name=innercircle",
-    "bd": "cross-env NITRO_PRESET=cloudflare-pages vite build",
-    "deploy": "pnpm build && npx supabase gen types typescript --project-id txaeiudvoafwdffkfhjc > src/types/database.types.ts && wrangler pages deploy dist --project-name=innercircle"
+    "gen-types": "pnpm exec supabase gen types typescript --project-id txaeiudvoafwdffkfhjc > src/types/database.types.ts",
+    "deploy": "pnpm run build && pnpm exec wrangler pages deploy dist --project-name=innercircle"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",

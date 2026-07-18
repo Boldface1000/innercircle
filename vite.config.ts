@@ -9,7 +9,7 @@ export default defineConfig({
   plugins: [
     tanstackStart({
       server: {
-        entry: "index.js",
+        entry: "./index.html",
       },
       serverFns: {
         disableCsrfMiddlewareWarning: true,
