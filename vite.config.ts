@@ -3,26 +3,21 @@ import { tanstackStart } from "@tanstack/react-start/plugin/vite";
 import tailwindcss from "@tailwindcss/vite";
 import tsconfigPaths from "vite-tsconfig-paths";
 import viteReact from "@vitejs/plugin-react";
-import { nitro } from "nitro/vite";
 
 export default defineConfig({
   plugins: [
     tanstackStart({
       server: {
-        entry: "./index.html",
+        entry: "index.js",
       },
       serverFns: {
         disableCsrfMiddlewareWarning: true,
       },
     }),
-    nitro(),
     tsconfigPaths(),
     tailwindcss(),
     viteReact(),
   ],
-  nitro: {
-    preset: "cloudflare-pages",
-  },
 
   // ── Pre-bundle heavy deps so the browser doesn't do it on first load ──
   optimizeDeps: {

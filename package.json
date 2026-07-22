@@ -10,7 +10,7 @@
     "lint": "eslint .",
     "format": "prettier --write .",
     "gen-types": "pnpm exec supabase gen types typescript --project-id txaeiudvoafwdffkfhjc > src/types/database.types.ts",
-    "deploy": "pnpm run build && pnpm exec wrangler pages deploy dist --project-name=innercircle"
+    "deploy": "pnpm exec wrangler pages deploy dist --project-name=innercircle"
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",

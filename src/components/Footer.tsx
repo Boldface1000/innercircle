@@ -15,7 +15,9 @@ export function Footer() {
     <footer className="border-t border-border/40 bg-background/60 mt-16">
       <div className="mx-auto max-w-7xl px-5 sm:px-8 py-12 grid gap-10 md:grid-cols-4">
         <div>
-          <div className="font-display tracking-[0.3em] text-foreground">PAIGE · INNER CIRCLE</div>
+          <div className="font-display tracking-[0.3em] text-foreground">
+            PAIGE BUECKERS · INNER CIRCLE
+          </div>
           <p className="mt-3 text-sm text-muted-foreground leading-relaxed">
             An exclusive members-only fan experience. Verified content, private community.
           </p>
@@ -36,19 +38,29 @@ export function Footer() {
         </div>
 
         <div className="text-sm">
-          <div className="text-[10px] uppercase tracking-[0.25em] text-muted-foreground mb-3">Contact</div>
+          <div className="text-[10px] uppercase tracking-[0.25em] text-muted-foreground mb-3">
+            Contact
+          </div>
           <div className="flex items-start gap-2 text-muted-foreground">
             <MapPin className="h-4 w-4 mt-0.5" />
-            <span>2200 East Devon Ave<br/>Des Plaines, IL 60018, USA</span>
+            <span>
+              2200 East Devon Ave
+              <br />
+              Des Plaines, IL 60018, USA
+            </span>
           </div>
           <div className="mt-3 flex items-center gap-2 text-muted-foreground">
             <Phone className="h-4 w-4" />
-            <a href="tel:+18475550199" className="hover:text-foreground">+1 (847) 555-0199</a>
+            <a href="tel:+18475550199" className="hover:text-foreground">
+              +1 (847) 555-0199
+            </a>
           </div>
         </div>
 
         <div className="text-sm">
-          <div className="text-[10px] uppercase tracking-[0.25em] text-muted-foreground mb-3">Sponsors</div>
+          <div className="text-[10px] uppercase tracking-[0.25em] text-muted-foreground mb-3">
+            Sponsors
+          </div>
           <ul className="space-y-1.5 text-muted-foreground">
             {sponsors.map((s) => (
               <li key={s}>{s}</li>
@@ -57,15 +69,23 @@ export function Footer() {
         </div>
 
         <div className="text-sm">
-          <div className="text-[10px] uppercase tracking-[0.25em] text-muted-foreground mb-3">Help</div>
+          <div className="text-[10px] uppercase tracking-[0.25em] text-muted-foreground mb-3">
+            Help
+          </div>
           <ul className="space-y-1.5">
             <li>
-              <Link to="/support" className="text-muted-foreground hover:text-foreground inline-flex items-center gap-1.5">
+              <Link
+                to="/support"
+                className="text-muted-foreground hover:text-foreground inline-flex items-center gap-1.5"
+              >
                 <LifeBuoy className="h-3.5 w-3.5" /> Support
               </Link>
             </li>
             <li>
-              <a href="mailto:paigebeuckers.fansprotection@gmail.com" className="text-muted-foreground hover:text-foreground">
+              <a
+                href="mailto:paigebeuckers.fansprotection@gmail.com"
+                className="text-muted-foreground hover:text-foreground"
+              >
                 paigebeuckers.fansprotection@gmail.com
               </a>
             </li>

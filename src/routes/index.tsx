@@ -10,10 +10,17 @@ import { Footer } from "@/components/Footer";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "The Inner Circle — Paige" },
-      { name: "description", content: "An exclusive members-only platform for the Paige fanbase. Access, content, and community." },
-      { property: "og:title", content: "The Inner Circle — Paige" },
-      { property: "og:description", content: "An exclusive members-only platform for the Paige fanbase." },
+      { title: "The Inner Circle — Paige Bueckers" },
+      {
+        name: "description",
+        content:
+          "An exclusive members-only platform for the Paige fanbase. Access, content, and community.",
+      },
+      { property: "og:title", content: "Paige Bueckers' - The Inner Circle" },
+      {
+        property: "og:description",
+        content: "An exclusive members-only platform for Paige's fanbase.",
+      },
     ],
   }),
   component: Index,
